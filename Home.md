@@ -19,11 +19,10 @@ How to fix a headings accessibility issue
 * go to the page and re-WAVE it to make sure the issue is gone
 * edit the page again to add the accessibility metadata! Here's an example:
 
-`
-# ACCESSIBILITY INFO
-accessibility-info:
-     - { text: 'WAVE tested - 0 errors', date: '2020-05-22', url: 'https://wave.webaim.org/' }
-`
+`# ACCESSIBILITY INFO`
+`accessibility-info:`
+`     - { text: 'WAVE tested - 0 errors', date: '2020-05-22', url: 'https://wave.webaim.org/' }`
+
 
 * All set? close the issue!
 
