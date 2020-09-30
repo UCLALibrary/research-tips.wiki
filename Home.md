@@ -20,9 +20,12 @@ How to fix a headings accessibility issue
 * edit the page again to add the accessibility metadata! Here's an example:
 
 `# ACCESSIBILITY INFO`
+
 `accessibility-info:`
+
 `     - { text: 'WAVE tested - 0 errors', date: '2020-05-22', url: 'https://wave.webaim.org/' }`
 
+See https://github.com/UCLALibrary/research-tips/blob/gh-pages/tutorial-workshop-metadata-template.md for more info on the metadata part!
 
 * All set? close the issue!
 
