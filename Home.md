@@ -13,7 +13,7 @@ How to fix a headings accessibility issue
 * Run a WAVE test to confirm that the issue is still there - this will also help you find where the issue is on the page.
 * Go to the code for the page
 * Click "Edit"
-* Change the headings so that the first heading on the page is an <h2> and all subsequent headings are in order. They can get more specific, or stay at h2 - just be sure no heading levels get skipped (i.e., don't skip from h2 to h4)
+* Change the headings so that the first heading on the page is an `<h2>` and all subsequent headings are in order. They can get more specific, or stay at `h2` - just be sure no heading levels get skipped (i.e., don't skip from h2 to h4)
 * Save your changes!
 * Let the site rebuild - it usually takes a minute or so for github to rebuild the site
 * go to the page and re-WAVE it to make sure the issue is gone
